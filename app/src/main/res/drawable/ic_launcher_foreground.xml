@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Battery Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,32h32c2.2,0 4,1.8 4,4v36c0,2.2 -1.8,4 -4,4H38c-2.2,0 -4,-1.8 -4,-4V36c0,-2.2 1.8,-4 4,-4z"/>
+    <!-- Battery Top Pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,24h12c1.1,0 2,0.9 2,2v6H46v-6c0,-1.1 0.9,-2 2,-2z"/>
+    <!-- Lightning Bolt / Charge Symbol -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M56,44L46,58h8l-2,10l12-16h-8z"/>
+</vector>
