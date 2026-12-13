@@ -12,7 +12,7 @@
         android:id="@+id/battery_percentage"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="--%"
+        android:text="@string/widget_percentage_placeholder"
         android:textColor="@android:color/white"
         android:textSize="24sp"
         android:textStyle="bold" />
@@ -21,7 +21,7 @@
         android:id="@+id/battery_status"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Status"
+        android:text="@string/widget_status_placeholder"
         android:textColor="@android:color/darker_gray"
         android:textSize="14sp" />
 

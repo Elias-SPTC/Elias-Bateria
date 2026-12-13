@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">Elias-Bateria</string>
     <string name="hello_bateria">Hello Bateria!</string>
+    <string name="widget_percentage_placeholder">--%</string>
+    <string name="widget_status_placeholder">Status</string>
+    <string name="widget_charging">Carregando</string>
+    <string name="widget_not_charging">Desconectado</string>
 </resources>
